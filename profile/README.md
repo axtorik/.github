@@ -8,6 +8,6 @@ One law binds all of it: **do more with less.** We draw capability from precisio
 
 Our mark is the map. Red we build. Blue we awaken. Green we embody. Black we never finish.
 
-**Elsewhere:** [axtorik.com](https://axtorik.com) · [X](https://x.com/axtorik) · [YouTube](https://www.youtube.com/@axtorik) · [LinkedIn](https://www.linkedin.com/in/axtorik/) · [Discord](https://discord.gg/NyZHq6bsDU)
+**Elsewhere:** [axtorik.com](https://axtorik.com) · [X](https://x.com/axtorik) · [YouTube](https://www.youtube.com/@axtorik) · [LinkedIn](https://www.linkedin.com/company/axtorik/) · [Discord](https://discord.gg/NyZHq6bsDU)
 
 **Talk to us:** hello@axtorik.com
